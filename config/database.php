@@ -1,7 +1,7 @@
 <?php 
 
 $host = "127.0.0.1";
-$db_name = "";
+$db_name = "phpblog";
 $db_charset = "utf8mb4";
 $username = "root";
 $password = "";
@@ -14,7 +14,7 @@ try{
 
     $pdo = new PDO("mysql:host=$host;dbname=$db_name;charset=$db_charset",$username,$password,$pdo_options);
 
-    echo "Connected successfully!";
+    // echo "Connected successfully!";
 
 }catch(PDOException $e){
     die("Connection failed:" . $e->getMessage());

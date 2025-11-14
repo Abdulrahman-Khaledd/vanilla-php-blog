@@ -1,5 +1,5 @@
 -- Create the database
-CREATE DATABASE phpblog IF NOT EXIST;
+CREATE DATABASE IF NOT EXISTS phpblog;
 USE phpblog;
 -- Table 1: Categories (to organize posts)
 CREATE TABLE categories (
