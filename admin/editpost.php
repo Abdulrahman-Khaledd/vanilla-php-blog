@@ -110,11 +110,11 @@ if(isset($_GET['id'])){
                         <select class="form-select" name="status">
                             <?php 
                             if($status == 'draft'){
-                               echo '<option value="draft" checked="true">Draft</option>';
+                               echo '<option value="draft" selected >Draft</option>';
                                echo '<option value="published">Published</option>';     
                             }else{
                                echo '<option value="draft">Draft</option>';
-                               echo '<option value="published" checked="true">Published</option>';  
+                               echo '<option value="published" selected >Published</option>';  
                             }
                             ?>
                         </select>
