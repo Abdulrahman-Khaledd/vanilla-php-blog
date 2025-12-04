@@ -22,7 +22,7 @@
                 <span class="me-3">
                     <i class="bi bi-person-circle"></i> Admin User
                 </span>
-                <a href="../auth/logout.php" class="btn btn-outline-light btn-sm">
+                <a href="../index.php" class="btn btn-outline-light btn-sm">
                     <i class="bi bi-box-arrow-right"></i> Logout
                 </a>
             </div>
